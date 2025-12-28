@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        /* Light Mode Base */
+        --background: 34 50% 97%;
+        /* Approximated OKLCH conversion for Tailwind 3 compatibility if needed, but lets try variables */
+        /* Using Hex/RGB fallbacks or direct values if Tailwind 3.4 handles generic vars well. 
+       Tailwind 3.4 doesn't support OKLCH natively in all browsers without postcss-preset-env, 
+       so I will use the CSS variables and let the browser handle it (modern browsers support oklch).
+    */
+
+        --background: 97.51% 0.00674 67.377;
+        /* oklch(97.512% 0.00674 67.377) */
+        --foreground: 18% 0.02 45;
+        --card: 100% 0.00011 271.152;
+        --card-foreground: 18% 0.02 45;
+        --popover: 99.5% 0.004 80;
+        --popover-foreground: 18% 0.02 45;
+
+        --primary: 69.18% 0.18855 38.353;
+        --primary-foreground: 98% 0.008 80;
+
+        --secondary: 94% 0.018 70;
+        --secondary-foreground: 25% 0.025 45;
+
+        --muted: 94.5% 0.014 75;
+        --muted-foreground: 45% 0.015 60;
+
+        --accent: 93.996% 0.01787 64.782;
+        --accent-foreground: 22% 0.025 45;
+
+        --destructive: 55% 0.22 27;
+        --destructive-foreground: 98% 0.005 30;
+
+        --border: 88% 0.015 80;
+        --input: 82% 0.012 75;
+        --ring: 69.18% 0.18855 38.353;
+
+        --radius: 0.8rem;
+
+        /* Charts */
+        --chart-1: 65% 0.18 160;
+        --chart-2: 60% 0.2 28;
+        --chart-3: 58% 0.19 295;
+        --chart-4: 55% 0.2 260;
+        --chart-5: 68% 0.16 85;
+
+        /* Sidebar */
+        --sidebar: 94.637% 0.00925 62.27;
+        --sidebar-foreground: 20% 0.02 45;
+        --sidebar-primary: 25% 0.025 45;
+        --sidebar-primary-foreground: 98% 0.008 80;
+        --sidebar-accent: 88.94% 0.02161 65.18;
+        --sidebar-accent-foreground: 22% 0.025 45;
+        --sidebar-border: 58.814% 0.15852 38.26;
+        --sidebar-ring: 69.18% 0.18855 38.353;
+    }
+
+    .dark {
+        --background: 14% 0.004 285;
+        --foreground: 95% 0.003 285;
+        --card: 18% 0.005 285;
+        --card-foreground: 95% 0.003 285;
+        --popover: 20% 0.006 285;
+        --popover-foreground: 95% 0.003 285;
+
+        --primary: 69.18% 0.18855 38.353;
+        --primary-foreground: 12% 0.008 285;
+
+        --secondary: 22% 0.004 285;
+        --secondary-foreground: 93% 0.003 285;
+
+        --muted: 20% 0.004 285;
+        --muted-foreground: 60% 0.003 285;
+
+        --accent: 26% 0.006 285;
+        --accent-foreground: 95% 0.003 285;
+
+        --destructive: 62% 0.2 28;
+        --destructive-foreground: 98% 0.005 30;
+
+        --border: 28% 0.004 285;
+        --input: 32% 0.005 285;
+        --ring: 69.18% 0.18855 38.353;
+
+        --chart-1: 72% 0.17 158;
+        --chart-2: 68% 0.19 30;
+        --chart-3: 68% 0.18 298;
+        --chart-4: 65% 0.18 262;
+        --chart-5: 74% 0.15 88;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Funnel Display', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}
